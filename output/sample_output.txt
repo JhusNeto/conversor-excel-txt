@@ -1,0 +1,4 @@
+Nome;Valor;Data
+João Silva;1500.5;2026-01-15
+Maria Santos;2300;2026-02-01
+Pedro Costa;890.99;2026-02-10
